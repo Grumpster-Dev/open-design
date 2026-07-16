@@ -1,6 +1,6 @@
 # Open Design 插件规范包
 
-语言：[English](README.md) | 简体中文
+语言：[English](collab/nexu-io/open-design/plugins/spec/README.md) | 简体中文
 
 这个文件夹是给 Open Design 插件作者使用的可共享规范包。它既适合人直接阅读，也适合交给 Claude Code、Codex、Cursor、OpenClaw、Hermes Agent 或其他兼容 Agent Skills 的编码 agent 使用。
 

@@ -7,7 +7,7 @@
 
 **作者：** lewis &lt;sudolewis@gmail.com&gt;
 **协议：** MIT
-**English docs:** [README.md](README.md)
+**English docs:** [README.md](collab/nexu-io/open-design/design-templates/html-ppt/README.md)
 
 ![html-ppt 封面 · 实时预览](https://repo-assets.open-design.ai/resources/images/design-templates/html-ppt/hero.gif)
 

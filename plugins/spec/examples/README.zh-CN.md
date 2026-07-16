@@ -1,6 +1,6 @@
 # 插件规范示例
 
-语言：[English](README.md) | 简体中文
+语言：[English](collab/nexu-io/open-design/plugins/spec/examples/README.md) | 简体中文
 
 这些示例是给插件作者和外部 agent 使用的源材料。它们不是随包一方插件，daemon 启动时不会扫描这个目录。
 

@@ -1,6 +1,6 @@
 # Open Design 插件
 
-语言：[English](README.md) | 简体中文
+语言：[English](collab/nexu-io/open-design/plugins/README.md) | 简体中文
 
 这个目录有两类职责：
 

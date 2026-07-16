@@ -9,7 +9,7 @@
 **Autor:** lewis &lt;sudolewis@gmail.com&gt;
 **Licença:** MIT
 **中文文档:** [README.zh-CN.md](README.zh-CN.md)
-**English:** [README.md](README.md)
+**English:** [README.md](collab/nexu-io/open-design/design-templates/html-ppt/README.md)
 
 ![html-ppt — capa com previews ao vivo](https://repo-assets.open-design.ai/resources/images/design-templates/html-ppt/hero.gif)
 

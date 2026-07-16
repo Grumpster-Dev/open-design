@@ -145,7 +145,7 @@ Open Design currently supports **19 languages** across different surfaces:
 ### File Locations
 
 - **UI dictionaries**: [`apps/web/src/i18n/locales/`](apps/web/src/i18n/locales/)
-- **English sources**: [`README.md`](README.md), [`QUICKSTART.md`](QUICKSTART.md), [`CONTRIBUTING.md`](CONTRIBUTING.md), [`MAINTAINERS.md`](MAINTAINERS.md) stay in the project root
+- **English sources**: [`README.md`](collab/nexu-io/open-design/README.md), [`QUICKSTART.md`](QUICKSTART.md), [`CONTRIBUTING.md`](CONTRIBUTING.md), [`MAINTAINERS.md`](MAINTAINERS.md) stay in the project root
 - **Translated docs**: [`docs/i18n/`](docs/i18n/) holds every `README.{lang}.md`, `QUICKSTART.{lang}.md`, `CONTRIBUTING.{lang}.md`, and `MAINTAINERS.{lang}.md`
 - **Display metadata**: `apps/web/src/i18n/content*.ts` (optional, for gallery/examples)
 
